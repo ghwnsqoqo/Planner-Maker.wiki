@@ -23,4 +23,5 @@ int mytime = 3;
 Sleep(mytime * 1000); // 3초 지연  
  printf("지연 성공! 지연되는게 느껴지셨죠?\n");   
  return 0;}  
-출처] [C 언어] Sleep 함수 |작성자 지돌이]  
+
+[출처](http://blog.naver.com/kangheero?Redirect=Log&logNo=154143523)
