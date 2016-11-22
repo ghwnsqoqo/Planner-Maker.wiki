@@ -5,23 +5,35 @@ Sleep() 형식으로 사용하는데 괄호 안에 숫자 1이 1/1000초, 즉 1�
  Sleep함수는 windows.h 헤더파일 안에 정의되어 있습니다.  
  <주의사항> Sleep의 S는 반드시 대문자이어야 합니다.  
   
- #include<windows.h>  
- int main()  
- {  
-   printf("Sleep함수 예제");  
-  Sleep(1000);//1초지  
- printf("지연성공");  
- }  
+` #include<windows.h>  `
+
+ `int main()  `
+
+ `{  `
+
+   `printf("Sleep함수 예제");  `
+
+  `Sleep(1000);//1초지  `
+
+ `printf("지연성공");  `
+
+ `}`  
+
  ------------------------------------------------------------------  
  변수를 이용한 사용 방법은  
 main함수에 임의의 변수( mytime이라고 생성했습니다.)를 생성하고 변수에 3이라는 숫자를 입력시키고 호출하는 것이다.   
  Sleep(mytime * 1000) <- 이렇게 사용하면 곱이 3000이 되어 3초간 지연시키게 된다.  
 
-int main(){  
-int mytime = 3;  
- printf("Sleep함수는 프로그램 실행을 지연시킵니다.\n");   
-Sleep(mytime * 1000); // 3초 지연  
- printf("지연 성공! 지연되는게 느껴지셨죠?\n");   
- return 0;}  
+``int main(){  ``
+
+``int mytime = 3;  ``
+
+ ``printf("Sleep함수는 프로그램 실행을 지연시킵니다.\n");   ``
+
+``Sleep(mytime * 1000); // 3초 지연  ``
+
+ ``printf("지연 성공! 지연되는게 느껴지셨죠?\n");   ``
+
+ ``return 0;}  ``
 
 [출처](http://blog.naver.com/kangheero?Redirect=Log&logNo=154143523)
